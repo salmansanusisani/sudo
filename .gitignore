@@ -1,0 +1,5 @@
+.sudo_config.json
+.sudo_memory.json
+.sudo_debug.log
+__pycache__/
+*.pyc
